@@ -57,8 +57,20 @@ Undergraduate Majors/
 Generated, never edited by hand. It has one `[[<Area> Majors Index|<College name>]]` line per college,
 in alphabetical order, each followed by that college's index body indented one more tab.
 
-## 6. Adding or changing a program
+## 6. Minors
+`Undergraduate Minors/` follows the same rules, with these differences:
+- Notes use the catalog's "Undergraduate Minors" list names, which end in `, Minor` (`Economics, Minor`).
+  The one combined program keeps its full catalog name:
+  `Film Studies, Minor; and Video Production, Undergraduate Certificate`.
+- Each minor goes in the folder of the college that offers it. Minors have no concentrations, so there
+  are no subfolders.
+- College indexes are named `<Area> Minors Index.md`. Their first line is
+  `[Undergraduate Minors](<the college's page on academics.charlotte.edu>)`, and everything is under a
+  single `Minor` heading.
+- `Undergraduate Minors Index.md` is generated the same way as the majors main index.
+
+## 7. Adding or changing a program
 1. Create or rename the note following sections 1–3. When a major gains its first concentration, create
    its `<Major> (<Degree>)` folder and move the major's note into it.
-2. Run `python scripts/build_indexes.py`. It rewrites every majors index and exits with an error that
+2. Run `python scripts/build_indexes.py`. It rewrites every majors and minors index and exits with an error that
    names the problem if anything breaks these rules.

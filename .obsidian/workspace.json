@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Undergraduate Majors/Undergraduate Majors Index.md",
+                "file": "Undergraduate Minors/Undergraduate Minors Index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Undergraduate Majors Index"
+              "title": "Undergraduate Minors Index"
             }
           }
         ]
@@ -190,8 +190,11 @@
   },
   "active": "57d967469e640e20",
   "lastOpenFiles": [
-    "Undergraduate Majors/William States Lee College of Engineering/Engineering Majors Index.md",
+    "Undergraduate Minors/College of Computing & Informatics/AI Systems Development, Minor.md",
+    "Undergraduate Minors/Undergraduate Minors Index.md",
     "Undergraduate Majors/Undergraduate Majors Index.md",
+    "Undergraduate Majors/Belk College of Business/Business Majors Index.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Engineering Majors Index.md",
     "Undergraduate Majors/Klein College of Science/Science Majors Index.md",
     "Undergraduate Majors/College of Humanities & Earth and Social Sciences/Humanities, Earth & Social Sciences Majors Index.md",
     "Undergraduate Majors/College of Health & Human Services/Health Majors Index.md",
@@ -213,9 +216,6 @@
     "Undergraduate Majors/William States Lee College of Engineering/Electromechanical Systems Concentration.md",
     "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering Technology.md",
     "Undergraduate Majors/William States Lee College of Engineering/Electromechanical Engineering Technology, Applied Energy Concentration.md",
-    "Undergraduate Majors/William States Lee College of Engineering/Electromechanical Engineering Technology.md",
-    "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering.md",
-    "Undergraduate Majors/William States Lee College of Engineering/Electrical Engineering, Power and Energy Systems Concentration.md",
     "Undergraduate Majors/College of Computing & Informatics/BS",
     "Undergraduate Majors/College of Computing & Informatics/BA",
     "Computer Science, Web",
