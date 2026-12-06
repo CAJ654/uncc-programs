@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "d8c8c90afe27c342",
+    "type": "split",
+    "children": [
+      {
+        "id": "4e7b6a4d649999d9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "57d967469e640e20",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Undergraduate Majors/Undergraduate Majors Index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Undergraduate Majors Index"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fc45693b7b55ef38",
+    "type": "split",
+    "children": [
+      {
+        "id": "4649e40709530cd2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6886ff41928a0406",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c560cb800219fa3f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b051da98a182d519",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "53d09ad045eb59f7",
+    "type": "split",
+    "children": [
+      {
+        "id": "b1a3ed3cefb5ea81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "01d529c73f6dc0db",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering Technology, Applied Energy Concentration.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b053e110e1791deb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering Technology, Applied Energy Concentration.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "cc1e2f396c83f7fe",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8767de227d515f26",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "da20c7aaf86bbe6e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering Technology, Applied Energy Concentration.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "57d967469e640e20",
+  "lastOpenFiles": [
+    "Undergraduate Majors/William States Lee College of Engineering/Engineering Majors Index.md",
+    "Undergraduate Majors/Undergraduate Majors Index.md",
+    "Undergraduate Majors/Klein College of Science/Science Majors Index.md",
+    "Undergraduate Majors/College of Humanities & Earth and Social Sciences/Humanities, Earth & Social Sciences Majors Index.md",
+    "Undergraduate Majors/College of Health & Human Services/Health Majors Index.md",
+    "Undergraduate Majors/College of Computing & Informatics/Computer & Data Science Majors Index.md",
+    "Undergraduate Majors/College of Arts + Architecture/Arts & Architecture Majors Index.md",
+    "Undergraduate Majors/Cato College of Education/Education Majors Index.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering Technology, Applied Energy Concentration.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering, Precision Engineering and Metrology Concentration.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering, Motorsports Concentration.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering, Energy Engineering Concentration.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering, Biomedical Engineering Concentration.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering, Aerospace Engineering Concentration.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Fire and Safety Engineering Technology, Occupational Safety Concentration.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Fire and Safety Engineering Technology, Fire Safety Concentration.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Fire and Safety Engineering Technology.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Systems Engineering, Energy Systems Concentration.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Systems Engineering.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Construction Management, Applied Energy and Sustainable Systems Concentration.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Electromechanical Systems Concentration.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering Technology.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Electromechanical Engineering Technology, Applied Energy Concentration.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Electromechanical Engineering Technology.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering.md",
+    "Undergraduate Majors/William States Lee College of Engineering/Electrical Engineering, Power and Energy Systems Concentration.md",
+    "Undergraduate Majors/College of Computing & Informatics/BS",
+    "Undergraduate Majors/College of Computing & Informatics/BA",
+    "Computer Science, Web",
+    "Undergraduate Majors/College of Humanities & Earth and Social Sciences",
+    "Undergraduate Majors/College of Health & Human Services",
+    "Undergraduate Majors/William States Lee College of Engineering",
+    "Undergraduate Majors/Cato College of Education",
+    "Undergraduate Majors/College of Computing & Informatics",
+    "Undergraduate Majors/College of Arts + Architecture",
+    "Undergraduate Majors/Belk College of Business/BSBA"
+  ]
+}

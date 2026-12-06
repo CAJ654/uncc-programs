@@ -1,0 +1,8 @@
+[[Business Minors | Belk College of Business]]
+[[Education Minors | Cato College of Education]]
+[[Arts & Architecture Minors | College of Arts + Architecture]]
+[[Computer & Data Science Minors | College of Computing & Informatics]]
+[[Health Minors | College of Health & Human Services]]
+[[Humanities, Earth & Social Sciences Minors | College of Humanities & Earth and Social Sciences]]
+[[Science Minors | Klein College of Science]]
+[[Engineering Minors | William States Lee College of Engineering]]
