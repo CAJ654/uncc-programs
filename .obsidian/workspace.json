@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Undergraduate Minors/Undergraduate Minors Index.md",
+                "file": "STYLE_GUIDE.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Undergraduate Minors Index"
+              "title": "STYLE_GUIDE"
             }
           }
         ]
@@ -190,8 +190,11 @@
   },
   "active": "57d967469e640e20",
   "lastOpenFiles": [
-    "Undergraduate Minors/College of Computing & Informatics/AI Systems Development, Minor.md",
+    "Undergraduate Majors/Belk College of Business/Economics (B.S.)/Economics, Business Concentration, B.S..md",
+    "STYLE_GUIDE.md.tmp.13360.a4cfa8a679cc",
+    "STYLE_GUIDE.md.tmp.13360.2ceab339b788",
     "Undergraduate Minors/Undergraduate Minors Index.md",
+    "Undergraduate Minors/College of Computing & Informatics/AI Systems Development, Minor.md",
     "Undergraduate Majors/Undergraduate Majors Index.md",
     "Undergraduate Majors/Belk College of Business/Business Majors Index.md",
     "Undergraduate Majors/William States Lee College of Engineering/Engineering Majors Index.md",
@@ -215,7 +218,6 @@
     "Undergraduate Majors/William States Lee College of Engineering/Construction Management, Applied Energy and Sustainable Systems Concentration.md",
     "Undergraduate Majors/William States Lee College of Engineering/Electromechanical Systems Concentration.md",
     "Undergraduate Majors/William States Lee College of Engineering/Mechanical Engineering Technology.md",
-    "Undergraduate Majors/William States Lee College of Engineering/Electromechanical Engineering Technology, Applied Energy Concentration.md",
     "Undergraduate Majors/College of Computing & Informatics/BS",
     "Undergraduate Majors/College of Computing & Informatics/BA",
     "Computer Science, Web",
@@ -223,8 +225,6 @@
     "Undergraduate Majors/College of Health & Human Services",
     "Undergraduate Majors/William States Lee College of Engineering",
     "Undergraduate Majors/Cato College of Education",
-    "Undergraduate Majors/College of Computing & Informatics",
-    "Undergraduate Majors/College of Arts + Architecture",
-    "Undergraduate Majors/Belk College of Business/BSBA"
+    "Undergraduate Majors/College of Computing & Informatics"
   ]
 }
